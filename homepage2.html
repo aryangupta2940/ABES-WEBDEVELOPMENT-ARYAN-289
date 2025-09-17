@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Bookstore Login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+        .header-bg {
+            background-color: #efc67c;
+        }
+        .sidebar {
+            width: 120px;
+            vertical-align: top;
+        }
+        .nav-bg {
+            background-color: #fcdeb7;
+        }
+        .nav-btn {
+            padding: 8px 16px;
+            border-right: 1px solid #ccc;
+            text-align: center;
+        }
+        .login-box {
+            padding-top: 32px;
+            text-align: left;
+            width: 360px;
+            margin: auto;
+        }
+        .login-label {
+            display: inline-block;
+            width: 120px;
+        }
+        .login-input {
+            width: 160px;
+            height: 24px;
+            margin-bottom: 12px;
+        }
+        .login-btn {
+            width: 80px;
+            height: 32px;
+            margin-right: 16px;
+            border: 2px solid #000;
+            background: #fff;
+            color: #b22222;
+            font-weight: bold;
+        }
+        .reset-btn {
+            width: 80px;
+            height: 32px;
+            background: #eee;
+            color: #b22222;
+            border: 1px solid #ccc;
+            font-weight: bold;
+        }
+        .website-name {
+            font-size: 1.5em;
+            text-align: center;
+        }
+        .category-list {
+            text-align: left;
+            padding-left: 24px;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr class="header-bg">
+            <td class="sidebar" rowspan="2" align="center"><b>Logo</b></td>
+            <td colspan="5" class="website-name">College Online Bookstore</td>
+        </tr>
+        <tr class="nav-bg">
+            <td class="nav-btn">Home</td>
+            <td class="nav-btn">Login</td>
+            <td class="nav-btn">Registration</td>
+            <td class="nav-btn">Catalogue</td>
+            <td class="nav-btn" style="border-right: none;">Cart</td>
+        </tr>
+        <tr>
+            <!-- Sidebar Categories -->
+            <td class="category-list">
+                CSE<br><br>
+                ECE<br><br>
+                EEE<br><br>
+                CIVIL
+            </td>
+            <!-- Login Form -->
+            <td colspan="5" style="text-align:center;">
+                <div class="login-box">
+                    <b>Login Page</b><br><br>
+                    <span class="login-label">User Name:</span>
+                    <input type="text" class="login-input"><br>
+                    <span class="login-label">Passwords:</span>
+                    <input type="password" class="login-input"><br><br>
+                    <button class="login-btn">Submit</button>
+                    <button class="reset-btn">Reset</button>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
